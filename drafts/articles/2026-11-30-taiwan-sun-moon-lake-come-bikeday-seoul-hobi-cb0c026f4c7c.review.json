@@ -1,0 +1,58 @@
+{
+  "topic_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1za0U4a0dTc1VlaWhCREhnVzZsLVhtczNUT3VuY0NPZzhnUkt6alZvS2VWOF9CVnAwTFdpaExvRVBwTk1vaGVsOW5DU19vV0NudEpPTXJjRkdMSXU1MWxVUklSODd2NE0?oc=5",
+  "checked_at": "2026-11-30T02:45:10.555114+00:00",
+  "evidence": {
+    "sources": [
+      {
+        "id": "S1",
+        "organization": "Taiwan Tourism Administration",
+        "url": "https://eng.taiwan.net.tw/m1.aspx?sNo=0044381",
+        "title": "Taiwan PASS Upgraded: New Version Launching April 1st The Tourism Administration Optimizes Rail Travel Packages to Become the Premier Choice for Cross-Regional Tourism > Tourism Administration, Republic of China (Taiwan)",
+        "retrieved_at": "2026-11-30T02:44:53.184797+00:00",
+        "role": "topic_candidate",
+        "excerpt": "Taiwan PASS Upgraded: New Version Launching April 1st The Tourism Administration Optimizes Rail Travel Packages to Become the Premier Choice for Cross-Regional Tourism > Tourism Administration, Republic of China (Taiwan) Jump to main content ::: Home News News Skip this sub-menu column and press [Enter]. If you continue, press [Tab] Decrease font size Increase font size Print share facebook twitter Plurk line Taiwan PASS Upgraded: New Version Launching April 1st The Tourism Administration Optimizes Rail Travel Packages to Become the Premier Choice for Cross-Regional Tourism Date: Apr 20, 2026 Number of Visitors: 17121 TAIPEI, TAIWAN – To align with sustainable tourism trends and meet the growing demands of independent travelers, the Tourism Administration, Ministry of Transportation and Communications (MOTC), has announced a comprehensive upgrade to its popular \"Taiwan PASS\" transportation e-vouchers, effective April 1st, 2026. The original five product categories have been streamlined into two optimized versions: the \"High Speed Rail (HSR) Edition\" (exclusive to international visitors) and the \"Taiwan Railway (TR) Edition\" (available to both domestic and international travelers). The upgraded Taiwan PASS now integrates four major metropolitan MRT systems and 15 scenic area shuttle services. By seamlessly connecting diverse transportation modes, the pass enhances travel convenience between urban cores and popular tourist attractions, thereby maximizing the economic benefits of cross-regional tourism. Simplified Options for Comprehensive Travel The Tourism Administration explained that this overhaul simplifies the previous complex array of products into two core offerings: the HSR Edition (priced at NT$2,800) and the TR Edition (priced at NT$2,500). Both versions center on a \"3-Day Unlimited Pass\" for their respective rail systems to address long-distance travel needs. Additionally, travelers can select one of four major metropolitan MRT systems and one of 15 scenic shuttle services, allowing for effortless exploration of Taiwan’s top destinations with a single pass. Solving the \"Last Mile\" Connection To address transportation gaps upon reaching destinations, the Taiwan PASS scenic shuttle service now includes four popular \"Taiwan Tourist Shuttle\" routes: Cingjing, Sun Moon Lake, Alishan, and Kenting. It also offers flexible options such as the Alishan Forest",
+        "text_sha256": "e7d810aef15e118a74cac03ee0f2d6e4837dcdcf63ee18cc07f2e2501b390fbf",
+        "status": "retrieved_not_verified"
+      },
+      {
+        "id": "S2",
+        "organization": "Taiwan Tourism Administration",
+        "url": "https://eng.taiwan.net.tw/",
+        "title": "Tourism Administration, Republic of China (Taiwan)-Taiwan Tourism Administration's Taiwan Tourism Information Website",
+        "retrieved_at": "2026-11-30T02:44:53.185268+00:00",
+        "role": "country_context",
+        "excerpt": "rom Day to Night! Jul 08, 2026 Hualien-Taitung Longitudinal Valley Tribal Tourism Brand Sets Off Again: The 6th \"Longitudinal Valley Tribal Food Paradise\" Grandly Debuts Apr 20, 2026 Taiwan PASS Upgraded: New Version Launching April 1st The Tourism Administration Optimizes Rail Travel Packages to Become the Premier Choice for Cross-Regional Tourism Jan 12, 2026 Actively Promoting Low-Carbon Tourism: The Tourism Administration Completes Carbon Footprint Assessment for 10 \"Phoenix Golden Journeys\" Dec 31, 2025 The 2026-2027 “Taiwan Tourism Biennial Calendar” is here! It includes 109 exciting activities set to attract tourists and help them experience the charm of Taiwan. More News OhBear Taoyuan Airport MRT / Taipei Metro Joint Ticket Popular attractions Northern Taiwan Central Taiwan Southern Taiwan Eastern Taiwan Offshore Islands The \"Northern Region\" encompasses seven cities and counties: Taipei City, New Taipei City, Keelung City, Yilan County, Taoyuan City, Hsinchu County, and Hsinchu City, combining urban vibrancy with natural landscapes. Taipei 101 offers panoramic city views, while its various night markets offer popular snacks like bubble tea, xiaolongbao (savory dumplings), and fried chicken cutlets. The National Palace Museum boasts a rich collection of historical artifacts, and is well worth exploring. Keelung features the Miaokou Night Market and the Heping Island coastline, showcasing its port city charm. New Taipei City's towns of Jiufen, Tamsui, Yingge, and Sanxia have “old streets” that retain a nostalgic and cultural atmosphere; the Nanya Rocks on the Northeast Coast and the Yehliu Geopark on the North Coast present unique natural landscapes of strangely shaped rocks; Yangmingshan National Park boasts magnificent volcanic terrain and beautiful flower fields. Northern Taiwan’s charming and diverse attractions also include Yilan's hot springs and coastline, Taoyuan's Daxi Old Street and Shimen Reservoir, and Hsinchu's technology park and Hakka settlements. These sites offer a combination of nature, culture, and leisure activities. Taipei City Shilin Night Market Taipei City Yangmingshan National Park New Taipei City Jiufen New Taipei City Yehliu Geopark Yilan County Jiaoxi Hot Springs Yilan County Guishan Island (Turtle Island) Keelung City Heping Island Park Taoyuan City Window on World Theme Park Keelung City Keelung Miaokou Snacks Hsinchu Co",
+        "text_sha256": "cae24893488b1e79c56b992bb4adb2a822fb883510d0e8142a00e7bb64278166",
+        "status": "retrieved_not_verified"
+      }
+    ],
+    "errors": [],
+    "original_news_fetched": false
+  },
+  "verification_status": "insufficient_evidence",
+  "publication_hold": true,
+  "issues": [
+    "본문 주장·출처 ID·원문 인용문 연결을 확인해야 합니다."
+  ],
+  "claims": [
+    {
+      "claim": "제15회 Come! BikeDay 자전거 축제가 대만 중부 일월담에서 개최되었다.",
+      "source_id": "S1",
+      "quote": "Taiwan PASS scenic shuttle service now includes four popular \"Taiwan Tourist Shuttle\" routes: Cingjing, Sun Moon Lake, Alishan, and Kenting.",
+      "citation_check": "missing_or_invalid",
+      "semantic_verdict": "not_verified"
+    },
+    {
+      "claim": "서울호비가 직접 일월담을 걸으며 대만 중부 여행 둘째 날을 경험했다.",
+      "source_id": "S1",
+      "quote": "The Tourism Administration Optimizes Rail Travel Packages to Become the Premier Choice for Cross-Regional Tourism",
+      "citation_check": "missing_or_invalid",
+      "semantic_verdict": "not_verified"
+    }
+  ],
+  "limitations": [
+    "인용문 일치는 사실의 정확성·최신성·주장 전체의 근거를 보장하지 않습니다.",
+    "모델이 중요한 주장을 누락했을 수 있어 제목·요약·본문 전체를 검토해야 합니다.",
+    "입국·비자·정책은 관할 정부 기관의 직접 발표를 별도로 확인해야 합니다."
+  ]
+}

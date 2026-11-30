@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T02:45:10.557765+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "news",
+  "draft_file": "2026-11-30-taiwan-sun-moon-lake-come-bikeday-seoul-hobi-cb0c026f4c7c.md",
+  "review_file": "2026-11-30-taiwan-sun-moon-lake-come-bikeday-seoul-hobi-cb0c026f4c7c.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "1. 대만 진먼 下. 붉은 벽돌집이 가지런히 늘어선 마을 - 여행신문",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyMXlzdlNCNnhoVS1aajI5cFd4LWRPNmUzbjY4NnQ2X1NYQjloX3Y4cjFIREpablJ4amFQYkY5bVZ6d3ZOQmo2dzNBU3dHaUhnaUFSQnFReDJORUt1cHRWYVVSc0pEejk2T2pOVExqbGZ5UQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. [대만관광청] 제15회 Come! BikeDay로 본 일월담 여행.. 서울호비가 걸어 본 대만 중부 여행 둘째 날 - 이로운뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1za0U4a0dTc1VlaWhCREhnVzZsLVhtczNUT3VuY0NPZzhnUkt6alZvS2VWOF9CVnAwTFdpaExvRVBwTk1vaGVsOW5DU19vV0NudEpPTXJjRkdMSXU1MWxVUklSODd2NE0?oc=5",
+      "source_count": 2,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}
