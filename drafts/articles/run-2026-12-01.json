@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T09:58:00.655618+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 대만 진먼 下. 붉은 벽돌집이 가지런히 늘어선 마을 - 여행신문",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyMXlzdlNCNnhoVS1aajI5cFd4LWRPNmUzbjY4NnQ2X1NYQjloX3Y4cjFIREpablJ4amFQYkY5bVZ6d3ZOQmo2dzNBU3dHaUhnaUFSQnFReDJORUt1cHRWYVVSc0pEejk2T2pOVExqbGZ5UQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. “방한 대만 관광객 200만 시대”···올마이투어, 타이베이 ITF 계기로 한국 호텔 판로 확대 - 스포츠경향",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwWldKdXhKaGZfVl9kZmJqN3NSeHZERkM5dFhBSkI4aGxOdVhoUl9mbFVxRFpkV1VlTGVQWXZ1VFY1QnlfdUx1d280bmZ6Y0lYeGdSWkF1UVlqOHRRTUHSAWNBVV95cUxOVWhsc1VxXzAzSUVyRktFVlBuY1l0ZWo1NjBmNF9JcVpMWHNfaDA2dHZQcjY2ZXN6X05sdWlYTUNhQnNaQkN3ZGw4OTRxd3lTZ1h3bms2cnBNMF8wVTVqcm5vOHc?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "3. \"한국 찾는 대만 관광객 200만명\"…올마이투어, 호텔 공급 확대 - 머니투데이 - 머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zbWhqdXprbDlrT1h4RG14Ujl4TlktZVFfQ2dkRmYyMDdvTzNhZFRudndkUGczVnkxa2ZjZThzMUx0SGF5V3lET1gtZ2J2OGlRdWE5M3E4dmQxTEV6ZWdXQ1lpLTRldFZGT2fSAW9BVV95cUxQVlNITU56ZXk3U3RKYXFmMGlvTlp6bjhUdk8tc2dId3RtblNVV2EyblI4U3BQNDY2MkdBTUlqbWFyZ1JtNGJsLXVfSGpmS3J1UHVIYWROTUZuT2t4NERjb1RZMFFabW1YQ2gxcGVKU3c?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
