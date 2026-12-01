@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "updated_at": "2026-12-01T16:37:44.021281+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "official_destination_guide",
+  "draft_file": "2026-12-02-vietnam-travel-transport-guide-517c8a26bd56.md",
+  "review_file": "2026-12-02-vietnam-travel-transport-guide-517c8a26bd56.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "1. 베트남, 세계 미식 여행지 톱 10에 선정 - Thông tấn xã Việt Nam",
+      "source_url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOOHh0aTkxMENsSFpRa19KZzVCWnpleVRkQUNsTDhNem5keGxRRF9EOUxzWENhWnItMjJkQTlEYWdKVjFUczBuY3lCdTFpS0NhcVNNVXpXR2tsSEdlcFl0N2tqdTZoeHF0Q0RlUWJ1MEMyOU04TWJyTy1vMllTQWxmNTBlRDdnQ1FfSUhQVVdTcTFiaFprcUt1TVZQYU5jZFpGcjJPQnFiZElrOFE2NnlWUUE1OV90UzZCOWtJMmJ4UFFZOXVyVWFhbERMTFV2UEFPYjR3T1dsOVJyeVdNOC1NdmxVaHVVeHhfbk1fZ2duWkh2aXZSeU1LNG9GQmo1TEQ5MWV2czZkVE9mSEc3NVQ4VmRLdzVpX0tzR0wxVVlaRWc4YUF1ZVZrM2NYTm5mdUs1SmYyWWxTZUpIWFVlaE1JeWpDWGtTMXlJa3dnanVqdHdhWlA5aFpod2xqZTUtQ1gwVEwySUJ1X0J5OVRLd2htaXJUemhraFhIQXk0UC00SXFGUjliaWktR0JrNmc4V3pBbVFMWlZ1SUZlenhKbk9xWDFNVV82Z2sweVp0M1hNUHFEdTdHVGktYXRrcGhjMlFFc0pINDlfMWVKNGJIMmlZdnhweDNuWGtJQnFNZWRyR3BteExNalVDTnluS1N5Y0UxWXBHLXRqemxyakpfVWtHMXA4c1hRZw?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. 베트남이 여행 웹사이트 순위에서 태국을 제쳤습니다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWRBZlBCb1ZDS3ctbWJyelVfcHJYNllCX2V4SktYRkh0S3l1MHhSNHBmOVVMSmU0ZVdYUzZrVmN5T0swVFprSEIyOFVzaHpvaFdRV0RRNWc4amlLSndGVlhCVElVSktaYlpxMG9pS1p4Ry1RYWQycWYxejNSdkRxc1VoZG95enBESEp3?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "3. 베트남 사파, 동남아에서 만나는 겨울 설경… 해발 3143m 판시판의 눈꽃 여행 - 여행레저신문",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pWmpuZ09hZUpEVVFCYUdqclM3TXRyazljWXg1b29JM3pKM2pxblJabm1pZG9YUGxWZm1hMDhBb3VzbXhfWnlxQ3ZVVGlJUGxLbXd5OExPbWgycURWSWhPazZ3QzhnVVN6S2ZGSUpaUXVwbF9zdDRxSDFLZTc?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "베트남 여행 준비: Transport",
+      "source_url": "https://vietnam.travel/plan-your-trip/transport-within-vietnam/",
+      "selection_mode": "official_destination_guide",
+      "source_count": 1,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "topic_url": "https://vietnam.travel/plan-your-trip/transport-within-vietnam/",
+  "checked_at": "2026-12-01T16:37:44.019623+00:00",
+  "evidence": {
+    "sources": [
+      {
+        "id": "S1",
+        "organization": "Vietnam Tourism",
+        "url": "https://vietnam.travel/plan-your-trip/transport-within-vietnam/",
+        "title": "Transport within Vietnam | Vietnam Tourism",
+        "retrieved_at": "2026-12-01T16:37:23.988377+00:00",
+        "role": "topic_candidate",
+        "excerpt": "Transport within Vietnam | Vietnam Tourism In this article Share Just like the diversity of its landscapes, Vietnam offers a variety of ways to get around. You may favour windswept motorbike rides, fly straight from point to point, or take the overland routes of trains and buses, soaking in the sights along the way. With a little planning (and an adventurous spirit), you can usually get where you want to go easily and comfortably. Within the cities there are plenty of taxis, buses, and cyclos; and out in the countryside, cycling is often an appealing option. Below is an overview of your transport options within Vietnam. Flights in Vietnam For those short on time, flying is the most convenient way to see several destinations within Vietnam. Many travellers underestimate the distance (and state of the roads) between cities and opt for buses or trains instead of flying. It's good to note that train rides from Ha Noi to Ho Chi Minh City can run up to 30 hours, and from Central Vietnam to either point, 16 hours is quite common. In light of this, it makes a lot of sense to opt for a one- or two-hour plane ride and spend more time in your destination. Prices for domestic tickets are surprisingly reasonable, and there are daily flights to all of the country's top destinations. Vietnam Airlines is the national carrier and has the most flights daily, while Vietjet , Bamboo Airways and Pacific Airlines both offer affordable deals for short hops around the country. Trains in Vietnam Averaging about 40km an hour, Vietnam's trains are an insightful and relaxing way to journey through the country. The North and South are connected by a single, 2,600km-track network managed by Vietnam Railways. The track snakes through the country from Ho Chi Minh City all the way to the Chinese border. Spring for the soft seats and four-berth cabins for a little extra comfort, or splurge on one of the private tourist sleeping cars that are now available for several key routes. The railroad line is undergoing renovations as much of the existing tracks date back to colonial times, so be sure to research before you go. Ha Noi Train Station Address : 120 Lê Duẩn, Cửa Nam, Hoàn Kiếm, Hà Nội, Vietnam Ho Chi Minh City Train Station Address : 1 Nguyễn Thông, phường 9, Quận 3, Hồ Chí Minh, Vietnam Buying train tickets in Vietnam You can buy your train tickets at counters in Vietnam's train stations",
+        "text_sha256": "10ed09d9c0ec2530f305a613225f533941aefe321ae670d17e3abd2632e05d06",
+        "status": "retrieved_not_verified"
+      }
+    ],
+    "errors": [],
+    "original_news_fetched": false
+  },
+  "verification_status": "insufficient_evidence",
+  "publication_hold": true,
+  "issues": [
+    "본문 주장·출처 ID·원문 인용문 연결을 확인해야 합니다."
+  ],
+  "claims": [
+    {
+      "claim": "비행기는 베트남 내 주요 도시 간 빠르고 편리한 이동 수단이며, 1~2시간 내외의 비행으로 여러 지역을 신속하게 연결한다.",
+      "source_id": "S1",
+      "quote": "it's good to note that train rides... make sense to opt for a one- or two-hour plane ride",
+      "citation_check": "missing_or_invalid",
+      "semantic_verdict": "not_verified"
+    },
+    {
+      "claim": "베트남의 기차는 평균 시속 40km로 여유롭게 여행하며 경치를 감상할 수 있는 교통수단이다.",
+      "source_id": "S1",
+      "quote": "Averaging about 40km an hour, Vietnam's trains are an insightful and relaxing way to journey through the country.",
+      "citation_check": "missing_or_invalid",
+      "semantic_verdict": "not_verified"
+    },
+    {
+      "claim": "하노이와 호치민 시를 잇는 단일 철도 노선은 약 2,600km이며, 일부 구간은 아직도 오래된 상태로 운행된다.",
+      "source_id": "S1",
+      "quote": "The North and South are connected by a single, 2,600km-track network... existing tracks date back to colonial times",
+      "citation_check": "missing_or_invalid",
+      "semantic_verdict": "not_verified"
+    },
+    {
+      "claim": "도시 내에서는 택시, 버스, 사이클로, 오토바이가 주요 교통수단이며, 오토바이는 짧은 거리 이동에 적합하다.",
+      "source_id": "S1",
+      "quote": "Within the cities there are plenty of taxis, buses, and cyclos",
+      "citation_check": "missing_or_invalid",
+      "semantic_verdict": "not_verified"
+    }
+  ],
+  "limitations": [
+    "인용문 일치는 사실의 정확성·최신성·주장 전체의 근거를 보장하지 않습니다.",
+    "모델이 중요한 주장을 누락했을 수 있어 제목·요약·본문 전체를 검토해야 합니다.",
+    "입국·비자·정책은 관할 정부 기관의 직접 발표를 별도로 확인해야 합니다."
+  ]
+}
