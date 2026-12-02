@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03",
+  "updated_at": "2026-12-02T16:50:38.578308+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 태국관광청, 다채로운 매력 홍보 영상 공개 - 트래블데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeXRxNjIzLW9DblhyVGZvdlFHWTFIOU5iSGcxUUY4d2p5eXJQOXRVTXVCVWRMQUlJX2RHaXd2R0JUV0pSTGhrUXp5dlU0OEQ5RjM4aTJ5LTYyaGlVeFVKVGpzUkdkYnlNdUJRVlByRXg?oc=5",
+      "source_count": 0,
+      "eligible_source_count": 0,
+      "error_count": 1
+    },
+    {
+      "title": "1. 대만 진먼 下. 붉은 벽돌집이 가지런히 늘어선 마을 - 여행신문",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyMXlzdlNCNnhoVS1aajI5cFd4LWRPNmUzbjY4NnQ2X1NYQjloX3Y4cjFIREpablJ4amFQYkY5bVZ6d3ZOQmo2dzNBU3dHaUhnaUFSQnFReDJORUt1cHRWYVVSc0pEejk2T2pOVExqbGZ5UQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. “방한 대만 관광객 200만 시대”···올마이투어, 타이베이 ITF 계기로 한국 호텔 판로 확대 - 스포츠경향",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwWldKdXhKaGZfVl9kZmJqN3NSeHZERkM5dFhBSkI4aGxOdVhoUl9mbFVxRFpkV1VlTGVQWXZ1VFY1QnlfdUx1d280bmZ6Y0lYeGdSWkF1UVlqOHRRTUHSAWNBVV95cUxOVWhsc1VxXzAzSUVyRktFVlBuY1l0ZWo1NjBmNF9JcVpMWHNfaDA2dHZQcjY2ZXN6X05sdWlYTUNhQnNaQkN3ZGw4OTRxd3lTZ1h3bms2cnBNMF8wVTVqcm5vOHc?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
