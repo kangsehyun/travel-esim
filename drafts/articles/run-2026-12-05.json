@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T02:56:41.678682+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "news",
+  "draft_file": "2026-12-05-japan-travel-costs-increase-korean-yearend-bookings-e972a5e8bcb5.md",
+  "review_file": "2026-12-05-japan-travel-costs-increase-korean-yearend-bookings-e972a5e8bcb5.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "1. 일본 유후인 호텔 예약 415.8% 증가…올겨울 한국인이 주목하는 온천마을 - 여행레저신문",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51NlJSZU1QdGp4WFpzTFdFSFZhQ3ZvQkw0YnBuNG9hOXpqZ09uWkk3amM1eFp0RnYzMFRiWFBKajVXd1RfWjlHM2twODlRNnRUMEhfd3hYdTRVcjZrWTFNV0twcUhYT0tXT0p3cTFMTGVwOGdWNURKQw?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. Travel Costs Jump 25%, Yet Korea Tops Japanese Year-End Trip Bookings - Seoul Economic Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWUJCMHlZbUh5ZjZ5cXFqQlkyeHh3aG0xZTN3RFpMNmRmTmpnN3psaGMyeElkc25FVXNDcEVHYndqNGo0OUZCVktPam1NZjlicUFwVFJVOXo5a2F2RUlLeXlZQUdOU2ZHOU15MkVNVVp0dkxPVUxIY3NSMWRRQTNIV1lqSjlVS29wRjFVdkNhSTJjb0VPUDhnZUJGeDc1UQ?oc=5",
+      "source_count": 2,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}
