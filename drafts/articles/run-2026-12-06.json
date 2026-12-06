@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T02:24:52.845348+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 일본 유후인 호텔 예약 415.8% 증가…올겨울 한국인이 주목하는 온천마을 - 여행레저신문",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51NlJSZU1QdGp4WFpzTFdFSFZhQ3ZvQkw0YnBuNG9hOXpqZ09uWkk3amM1eFp0RnYzMFRiWFBKajVXd1RfWjlHM2twODlRNnRUMEhfd3hYdTRVcjZrWTFNV0twcUhYT0tXT0p3cTFMTGVwOGdWNURKQw?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "1. “방한 대만 관광객 200만 시대”···올마이투어, 타이베이 ITF 계기로 한국 호텔 판로 확대 - 스포츠경향",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwWldKdXhKaGZfVl9kZmJqN3NSeHZERkM5dFhBSkI4aGxOdVhoUl9mbFVxRFpkV1VlTGVQWXZ1VFY1QnlfdUx1d280bmZ6Y0lYeGdSWkF1UVlqOHRRTUHSAWNBVV95cUxOVWhsc1VxXzAzSUVyRktFVlBuY1l0ZWo1NjBmNF9JcVpMWHNfaDA2dHZQcjY2ZXN6X05sdWlYTUNhQnNaQkN3ZGw4OTRxd3lTZ1h3bms2cnBNMF8wVTVqcm5vOHc?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "1. 베트남, 세계 미식 여행지 톱 10에 선정 - Thông tấn xã Việt Nam (TTXVN)",
+      "source_url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOOHh0aTkxMENsSFpRa19KZzVCWnpleVRkQUNsTDhNem5keGxRRF9EOUxzWENhWnItMjJkQTlEYWdKVjFUczBuY3lCdTFpS0NhcVNNVXpXR2tsSEdlcFl0N2tqdTZoeHF0Q0RlUWJ1MEMyOU04TWJyTy1vMllTQWxmNTBlRDdnQ1FfSUhQVVdTcTFiaFprcUt1TVZQYU5jZFpGcjJPQnFiZElrOFE2NnlWUUE1OV90UzZCOWtJMmJ4UFFZOXVyVWFhbERMTFV2UEFPYjR3T1dsOVJyeVdNOC1NdmxVaHVVeHhfbk1fZ2duWkh2aXZSeU1LNG9GQmo1TEQ5MWV2czZkVE9mSEc3NVQ4VmRLdzVpX0tzR0wxVVlaRWc4YUF1ZVZrM2NYTm5mdUs1SmYyWWxTZUpIWFVlaE1JeWpDWGtTMXlJa3dnanVqdHdhWlA5aFpod2xqZTUtQ1gwVEwySUJ1X0J5OVRLd2htaXJUemhraFhIQXk0UC00SXFGUjliaWktR0JrNmc4V3pBbVFMWlZ1SUZlenhKbk9xWDFNVV82Z2sweVp0M1hNUHFEdTdHVGktYXRrcGhjMlFFc0pINDlfMWVKNGJIMmlZdnhweDNuWGtJQnFNZWRyR3BteExNalVDTnluS1N5Y0UxWXBHLXRqemxyakpfVWtHMXA4c1hRZw?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
