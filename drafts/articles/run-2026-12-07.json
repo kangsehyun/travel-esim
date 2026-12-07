@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T02:38:26.782069+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 문화 및 관광 산업 발전을 촉진하기 위한 디지털 플랫폼과 계획을 발표합니다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekVsRkhvTEw5b0cxVlhDLVZqNlBBOHVwS1psX0hVellGOER1OWtRTFdHU3lOT1NRNjJIQXJ4VWZFenZaZ3RKdTItcFI0V1RHUEJqRzBOaHJpVkxDZzc0ZGxhcTduSHRVN2FLR3FydGJjNUpNdXVoWFk4bFRKLUZ4MFVOempsVTMzaS1QV0pVbzg0aWlFakdWbGl5cHBiSjZlVHBtOTlwLWpfRzRXSV91NS1hUQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. 베트남, 세계 미식 여행지 톱 10에 선정 - Thông tấn xã Việt Nam (TTXVN)",
+      "source_url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOOHh0aTkxMENsSFpRa19KZzVCWnpleVRkQUNsTDhNem5keGxRRF9EOUxzWENhWnItMjJkQTlEYWdKVjFUczBuY3lCdTFpS0NhcVNNVXpXR2tsSEdlcFl0N2tqdTZoeHF0Q0RlUWJ1MEMyOU04TWJyTy1vMllTQWxmNTBlRDdnQ1FfSUhQVVdTcTFiaFprcUt1TVZQYU5jZFpGcjJPQnFiZElrOFE2NnlWUUE1OV90UzZCOWtJMmJ4UFFZOXVyVWFhbERMTFV2UEFPYjR3T1dsOVJyeVdNOC1NdmxVaHVVeHhfbk1fZ2duWkh2aXZSeU1LNG9GQmo1TEQ5MWV2czZkVE9mSEc3NVQ4VmRLdzVpX0tzR0wxVVlaRWc4YUF1ZVZrM2NYTm5mdUs1SmYyWWxTZUpIWFVlaE1JeWpDWGtTMXlJa3dnanVqdHdhWlA5aFpod2xqZTUtQ1gwVEwySUJ1X0J5OVRLd2htaXJUemhraFhIQXk0UC00SXFGUjliaWktR0JrNmc4V3pBbVFMWlZ1SUZlenhKbk9xWDFNVV82Z2sweVp0M1hNUHFEdTdHVGktYXRrcGhjMlFFc0pINDlfMWVKNGJIMmlZdnhweDNuWGtJQnFNZWRyR3BteExNalVDTnluS1N5Y0UxWXBHLXRqemxyakpfVWtHMXA4c1hRZw?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "3. 문화 및 관광 산업을 국가 성장의 중요한 동력으로 삼는다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWG1vTWpqRW1rU21heFJKZWktakphQWd4a2tCc3k1RG50UFZhNkdKbThVTEhzUHJmclBPS1JRYmRiZGcwdDZJdmNwdm9sOWJVV2pmaFZWWFJyYnFCWGlYMk51cENKYVdNODd5NHlBTk9nVUJLeW81Q3FiUDZnVk5uVF9ZUDhFZWJ5NldRSm9Pem1SUHVQNmI5OXQ2MEVSN1dTajNIbldjUmpycjR4bzFtRjVB?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
