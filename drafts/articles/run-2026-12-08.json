@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T07:09:09.299994+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 베트남 문화 및 관광 산업 활성화를 위한 4개의 디지털 플랫폼이 발표되었습니다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlI4VWo5Q19VMWszVmFhTlN3cERlWkFleFVXRWVCZW5Jb2pvSjQ4czFHMDk0SkJyQmtOT2JCTXNnZG0yUzJVSXZfbkotNGJjX1FKbU54aTBEb1NCVGRjclUxWElPLVZOcmJRc2RhMWxGcEpSVHluTkU2anFlV3p5ZjRSYW5LcmdyVXBfOWN3TGY1VXFQZGc4am02RGg?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. 과거 수렵 부족, 이제는 관광객 맞이하는 원주민 공동체 - 씬짜오베트남",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94ZXNNX3FnWk0zRFBQNjNzdk1ldTJrOHh5Rk5TS0Zmb1libjJCd0dpcVEtaGhxcFZGaGcydzc3WGVoZGxabnBaaQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "3. 국가 관광 교류: 국제 시장과의 연결 확대. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXJYc3AtSFdBN1BQOUJCWHEtOG9NMFB1aHFOVXdDUmY1clhOdE45N0hTcTViRVBXSzVjM05GQjBuM0N4eXpmVXpadklzVF9KRlk4QmNyRnJEZTYzb2hQeUo0RlhJZ2NyTjBkX09hNE9vYVVBVTNrN1lXMThZRS1NMjJIQnk4T0x3Y0tSQ1pfXy1hYTV3Nmc?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
