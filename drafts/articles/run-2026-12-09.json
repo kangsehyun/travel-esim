@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T05:53:47.725355+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "news",
+  "draft_file": "2026-12-09-incheon-to-fukuoka-japan-travel-guide-c8825b2830d6.md",
+  "review_file": "2026-12-09-incheon-to-fukuoka-japan-travel-guide-c8825b2830d6.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "1. 일본 유후인 호텔 예약 415.8% 증가…올겨울 한국인이 주목하는 온천마을 - 여행레저신문",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51NlJSZU1QdGp4WFpzTFdFSFZhQ3ZvQkw0YnBuNG9hOXpqZ09uWkk3amM1eFp0RnYzMFRiWFBKajVXd1RfWjlHM2twODlRNnRUMEhfd3hYdTRVcjZrWTFNV0twcUhYT0tXT0p3cTFMTGVwOGdWNURKQw?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. Defu's Daily Vlog EP.9 | Leaving Korea for Fukuoka (Incheon Airport T1 to Japan) #japantravel - Howl.Link",
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QOFFKT3RvNnI1WnVVRHFTeEFDTG5KVUNYcUtqUU5WLWMyeDB3UE9UbWhBdV9ES2NFM2tr?oc=5",
+      "source_count": 2,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}
