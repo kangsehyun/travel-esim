@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T09:45:07.645484+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 베트남 푸꾸옥, 외국인 방문객 240만 명 돌파…겨울 휴양지로 뜨는 이유 - 여행레저신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEFqSmY4REs1T0VkTE43WlJxZ193cWM0c19WNXZVQnVHNXBEdDBnT3VLOE9DT2plQW03ZlUzXzFfR2ltZi1EaGUzLWhKaDhuWENtVFFKVlhGU1BnQ2ViUkpZcWJ0N19kaHVOS1Z1TXN6eGkzaUhVakczOXZsQkpvdkNTNUdjUTZPalE?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. 국가 관광 교류: 국제 시장과의 연결 확대. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXJYc3AtSFdBN1BQOUJCWHEtOG9NMFB1aHFOVXdDUmY1clhOdE45N0hTcTViRVBXSzVjM05GQjBuM0N4eXpmVXpadklzVF9KRlk4QmNyRnJEZTYzb2hQeUo0RlhJZ2NyTjBkX09hNE9vYVVBVTNrN1lXMThZRS1NMjJIQnk4T0x3Y0tSQ1pfXy1hYTV3Nmc?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "3. 베트남, 항공공급 늘었는데 수요는 ‘주춤’ - 트래블데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kcjkzbjRjX3FpdXJsSXpCSlVlckgzQUNnTms3RmYzd20zc091TlpERGIzNW16T3RMUE5Rd1ViWmx4XzN4NGJsQlRuMFdhMjdLTllsOURVdElfN1F2MHFRam9VRE4tLVpLZ3p3RWdhZTQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
