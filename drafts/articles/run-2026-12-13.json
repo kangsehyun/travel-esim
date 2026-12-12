@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "updated_at": "2026-12-12T15:03:51.205058+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 베트남에 처음으로 국가 관광 교류 플랫폼이 생겼습니다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkhJV2FTNGZ5RF9VSE13eElsOEh5SlVvd1lEM3Z5Ykc3akhVX3JEZDE4b0hWbnVmcDVvbnlhUXBZa2tyR0YzaFV5TmJQUm0wOXcyWV92X2xBbEFIcHk4RmZKQ0RTLVctcE10R0pZR2tnYTlfc3pneGdJc0hWMUFrN0R5OVlIOHBt?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. Travel – 바이바이 아시아나 - 씬짜오베트남",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UYjIzOHdlYkQ2S0tmTVo2b092eWgzRDFvdE5Ra0hWTkQ1QXdLVERRc3dyd1RiMU1CV2ZIMG9WTnV0bmJvckJVYQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "3. 베트남 푸꾸옥, 외국인 방문객 240만 명 돌파…겨울 휴양지로 뜨는 이유 - 여행레저신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEFqSmY4REs1T0VkTE43WlJxZ193cWM0c19WNXZVQnVHNXBEdDBnT3VLOE9DT2plQW03ZlUzXzFfR2ltZi1EaGUzLWhKaDhuWENtVFFKVlhGU1BnQ2ViUkpZcWJ0N19kaHVOS1Z1TXN6eGkzaUhVakczOXZsQkpvdkNTNUdjUTZPalE?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
