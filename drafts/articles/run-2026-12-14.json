@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T09:33:06.183285+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 베트남 다낭 겨울여행, 왕복 30만원대 항공권부터 온수풀 리조트까지 - 여행레저신문",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYmRKdDNGejZ4TDZQZzcwS0lDOWpGUEtrNVlISHRYaVJTQk9sOW8ySGVGWkhPcDBxX3FQdjlfUi1aSzNPUndvUkdoeVlLQURJRENwR2Q4U0FRR3VvZmI4YmRVYmw5TVkwVm5LSGJnY3VnRTIzdXFJQkVOUlIxcVN4WWlKRQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. 네 가지 디지털 플랫폼 발표: 베트남 문화와 관광은 어떻게 세계에 알려질까? - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzhVNjNwdTNfSlR3eVpSb1UzNXlSanlZeVBvMm1xcUtPQkNkMkU3YU1RMUU4eUN6aURSOUhSSWxfM2x2VE9UTF90Z25VMl9pRnBMamVUNjA5Z2thUW1tUlNJV0o4dVY4a3liWkVtNVFmU1VrQzZhOFV2UTlxX2c5akxOc3dQczE5bTdmelJKcXo2RWltZnBwdWVnX1NUMDdPUFZmckoyRQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "3. 베트남에 처음으로 국가 관광 교류 플랫폼이 생겼습니다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkhJV2FTNGZ5RF9VSE13eElsOEh5SlVvd1lEM3Z5Ykc3akhVX3JEZDE4b0hWbnVmcDVvbnlhUXBZa2tyR0YzaFV5TmJQUm0wOXcyWV92X2xBbEFIcHk4RmZKQ0RTLVctcE10R0pZR2tnYTlfc3pneGdJc0hWMUFrN0R5OVlIOHBt?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
