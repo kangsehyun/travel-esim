@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T01:48:46.444609+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "news",
+  "draft_file": "2026-12-17-japan-korea-travelers-1million-19fb9a380f2b.md",
+  "review_file": "2026-12-17-japan-korea-travelers-1million-19fb9a380f2b.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "1. [보도자료] 방일 한국인 여행자수, 연간 누계 최초 1,000 만 명 도달 - Japan National Tourism Organization (JNTO)",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0RzX0FTajdxUUJIUnJMZUhpSC1YU2tIMXdLWnVTMDBXN0d5dFhfWGJCMHhEVVhTWUU5MmtDOEZGVGpwSjFIc0VsVnFXb1g3RUVDamhINDRVVzFKaFo3bUo2V1MyNS02cnlWc3M4Z2NhRlc5a0haaWlWMVQ5R3pfeV9PZFVxWW9zaXNRaDZnaG44VlFSZ3UyQjFtYjQ5RGJUSW01bGlKcFhHdlNkdFprWXViWEw4YmZtVHc?oc=5",
+      "source_count": 2,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}
