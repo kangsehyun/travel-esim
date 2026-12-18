@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T00:44:00.849767+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "news",
+  "draft_file": "2026-12-18-japan-top-korean-travel-bookings-930million-visit-6d6c73837e9d.md",
+  "review_file": "2026-12-18-japan-top-korean-travel-bookings-930million-visit-6d6c73837e9d.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "2. Japan Tops Korean Travel Bookings Again as 9.3 Million Visit - Seoul Economic Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPal9IV0NBR1lkbmsyVGFBSllTRUxEc0ZtbHA5eHdLLU82cTRnSF9KR3VqcVB2SmhkbEc1WVhUVHA0WVFQMWNldDBjUlRMUE9rTzdmTHNxVG81emQzb3VxQ3RYRFZxOC1VUkQ2NTltdEJxdUxlM1BMbVN1b2NZRW1GODVpbk5ISG5FbE5lS0JUR1NYOXFZWFJYeEVFU0JhZGt2VFAw?oc=5",
+      "source_count": 2,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}
