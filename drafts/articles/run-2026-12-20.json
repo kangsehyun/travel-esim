@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-19T23:55:22.640895+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 베트남, 국가 관광 플랫폼 ‘vietnam.travel’ 첫선 - Thông tấn xã Việt Nam (TTXVN)",
+      "source_url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxOMG12dHpLSEhodDdMYmpqTUxzUmU1blllV1BaQ2daQVA5MGR4Q3B4N2VwdFg0MWRwY0RrNm43enRhclVzNjE2V05PZE4yUlJtN3BHTHRUNWtTb3E1SDNxUFYtWk9jQVNOdkpva1hzeDBjelljV0pUS0tIYlF0YzFVNjg2RW84RFY4Sm9nTlh3M0NGWGFoV2U4aHNiODVKZUhDSlA3MjZ2YXhxUHlURm9TMk53MEZDVGdHbWI0NG1FQnNpODA4ek96V092ZE9jeWR1dXhaOTIxWVpBVmV2T0wxUVFaV29jOXRmQ0pKcTFtV1VkTDBYUkp6ZmhieUVzMDgyZEJQYVhfTElWeFpydFdZN1R0TUJSVUtubC1ESU1zZ3lQWlJWOVZ1ejUwbHZjRXJvVlJsM1d4aFVBdVhWNzhPZHJ5dXBUeG4tOGdhU3gyX0xnS05jbnJoZlo1X2VrNXlKVkUtWnI2eXJfbGJlMDVvZk1iRm5VZERVd3hxVTdxZDU2RXFpSndNQmkydE5OLUJONTRSVHdNbDIwV2UybXYwOW10SVdoSnhaYnJfNnJjeVhKVTNFekw2QzE1dWpXd01DWEdrOGhTUXlrMHhWMGVSRm1RdGc1dG00RjZxRnhKdlQ3RTB2YS1USUR3Vk5CSW0wd0t0VW5PbkNBZUpmMUl2ZW85ZHlQY3QzYWlKeGVYVjByUmc?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. 베트남 여행 11개월 만에 2155만 명 돌파…한국인 366만 명, 달라진 동남아 관광시장 - 여행레저신문",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWI0a0FUeXFQWGNIenFEUmY0b2FMLUtBOG1PbDNtc3hhOG45aTlXWE5WTURhR0hYZlVxcDBqV1E3VGtwQ0dMRWpZS1l6WDdCX0Zic3Jaa3A2cUhWbXBPNXpBMkJsMHk1eXJaR3R4LXRnOEFvNXN0cnRnSG44TUdEU2tNT3M?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "3. 비엣트래블 항공은 히엔 회장의 트리니다드 토바고 생태계에 인수된 후 사명을 변경했습니다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRElFWS02Y2FvLWpBWVYzRU5rSTQ0SVF2eVVMdVNvWE1LX1FtOTlkUUFQXzlrVVNzcjhRaXNKenNSYndNU3hTaG85QjRpX0psTGthVjBJSzZ5a2h5ZGRWZkZBQjlrYktneFpOa0NfU1l5cGtEbWg3ODQwZE50M2dsSll6MjkyTEs3RVRWcm03aDRhcHl3Wl9UM1pNajBpdw?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
