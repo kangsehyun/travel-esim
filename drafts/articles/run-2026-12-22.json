@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T02:43:10.617511+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "news",
+  "draft_file": "2026-12-22-dong-europe-5-esim-data-guide-f21241d5949c.md",
+  "review_file": "2026-12-22-dong-europe-5-esim-data-guide-f21241d5949c.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "2. 동유럽5개국 이심 eSIM 체코 헝가리 보다폰 매일 500MB 무제한 1일 유심사 알림톡 - 판다랭크",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5USEZzX20yQWhsZ3c1MlY1dnZSNUFMQ2dMT3BsSmNIOW4yeS1oTlJUQUFnODRPQWw1dXRLVUNDakZ6RG5hUFFB?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}
