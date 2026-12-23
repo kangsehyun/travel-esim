@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T01:27:48.660864+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "news",
+  "draft_file": "2026-12-23-beyond-the-border-japan-south-koreans-travel-329f8f92b2ca.md",
+  "review_file": "2026-12-23-beyond-the-border-japan-south-koreans-travel-329f8f92b2ca.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "2. Beyond the Border: Why Japan Is No Longer a Foreign Holiday for South Koreans - 여행레저신문",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMUkwSzhVbEhmeGRWU0ZSVTNjT3lwUkhkN0h1ZnUwV3E3TkZ0cEh4d0Y0TkpTOFJFS2dkUk9zQTA0QS10SGJTbFltdlRDcVZpMXlzTGJaOHpKLUZGN28xOHhSTW9BSFVkSUxfaXVwWURHY3lTTHNWYTZrWlZJc0ppUy1Rc0M?oc=5",
+      "source_count": 2,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}
