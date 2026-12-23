@@ -151,7 +151,7 @@ items.forEach(function (p, i) {
 
   meta.hidden=true;meta.id='product-conditions-'+i;
   const specs=document.createElement('p');specs.className='product-key-spec';specs.textContent=(p.isUnlimited===true?'무제한 데이터':p.dataAmount||'데이터 확인 필요')+' · '+(p.validityDays?p.validityDays+'일':'기간 확인 필요')+'\n'+(p.dataType==='daily'?'매일 제공':p.dataType==='total'?'전체 기간 총량':'제공 방식 확인 필요');
-  const toggle=document.createElement('button');toggle.type='button';toggle.className='product-details-toggle';toggle.textContent='상세 조건 보기 ⌄';toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',meta.id);toggle.addEventListener('click',()=>{meta.hidden=!meta.hidden;toggle.setAttribute('aria-expanded',String(!meta.hidden));toggle.textContent=meta.hidden?'상세 조건 보기 ⌄':'상세 조건 접기 ⌃';});
+  const toggle=document.createElement('button');toggle.type='button';toggle.className='product-details-toggle';toggle.textContent='상세 조건 보기';toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',meta.id);toggle.addEventListener('click',()=>{meta.hidden=!meta.hidden;toggle.setAttribute('aria-expanded',String(!meta.hidden));toggle.textContent=meta.hidden?'상세 조건 보기':'상세 조건 접기';});
 
   const price = document.createElement('strong');
   price.className = 'price';
@@ -184,6 +184,8 @@ items.forEach(function (p, i) {
   article.appendChild(price);
   article.appendChild(link);
   article.appendChild(specs);article.appendChild(toggle);
+  const facts=document.createElement('p');facts.className='product-facts';facts.textContent='핫스팟 '+(p.hotspot===true?'가능':p.hotspot===false?'불가':'확인 필요')+'\n통신망 '+(p.isLocalNetwork===true?'현지망':p.isLocalNetwork===false?'로밍':'확인 필요');
+  article.appendChild(facts);
 
   box.appendChild(article);
 });
