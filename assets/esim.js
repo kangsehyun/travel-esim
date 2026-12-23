@@ -160,10 +160,10 @@ items.forEach(function (p, i) {
 
   const link = document.createElement('a');
   link.className = 'buy';
-  link.textContent = '구매 페이지 보기';
+  link.textContent = '이심모아에서 구매하기';
   link.target = '_blank';
   link.rel = 'sponsored noopener noreferrer';
-  link.setAttribute('aria-label', (p.title || 'eSIM 상품') + ' 구매 페이지 보기 (새 창)');
+  link.setAttribute('aria-label', (p.title || 'eSIM 상품') + ' 이심모아에서 구매하기 (새 창)');
 
   const safeUrl = purchaseUrl(p.url);
   if (safeUrl) {
