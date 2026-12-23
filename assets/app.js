@@ -24,13 +24,13 @@
     if (guide) {
       guide.hidden=!selectedCountry.guide;
       if(selectedCountry.guide)guide.href = selectedCountry.guide;
-      guide.textContent = '먼저 ' + selectedCountry.name + ' eSIM 선택 기준 보기 →';
+      guide.textContent = '먼저 ' + selectedCountry.name + ' eSIM 선택 기준 보기';
     }
     productLinks.forEach(function (link) {
       const code = link.dataset.tripCountry;
       if (!countries[code]) return;
       link.href = 'esim.html?country=' + code + (days?'&days='+days:'');
-      link.textContent = countries[code].name + ' ' + (days?days+'일':'전체 기간') + ' 상품 비교 →';
+      link.textContent = countries[code].name + ' ' + (days?days+'일':'전체 기간') + ' 상품 비교';
     });
     if (summary) summary.textContent = form
       ? selectedCountry.name + ' · ' + (days?days+'일 상품':'전체 기간')+' 조건으로 조회합니다.'
