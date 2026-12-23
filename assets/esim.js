@@ -45,6 +45,7 @@ const retryButton = document.getElementById('retry-products');
 const guideLink = document.getElementById('country-guide');
 let activeController = null;
 let retryAppend = false;
+let autoRetried = false;
 
 const sortSelect = document.getElementById('sort');
 const unlimitedCheck = document.getElementById('unlimited');
@@ -204,7 +205,7 @@ const currentRequest = ++requestNumber;
 if (activeController) activeController.abort();
 activeController = new AbortController();
 const controller = activeController;
-const timer = setTimeout(function () { controller.abort(); }, 15000);
+const timer = setTimeout(function () { controller.abort(); }, autoRetried ? 15000 : 10000);
 if(!append){allItems=[];nextOffset=0;total=null;hasMore=false;}
 box.setAttribute('aria-busy', 'true');
 if (retryButton) retryButton.hidden = true;
@@ -239,6 +240,7 @@ try {
   allItems=allItems.concat(received.filter(p=>{const key=p.id||p.url;if(!key)return true;if(seen.has(key))return false;seen.add(key);return true;}));
   total=Number.isInteger(data.total)&&data.total>=0?data.total:null;
   nextOffset+=50;hasMore=received.length>0&&(total!==null?nextOffset<total:received.length===50);
+  autoRetried=false;
   render();
 } catch (error) {
   if (currentRequest !== requestNumber) return;
@@ -251,6 +253,12 @@ try {
     retryButton.textContent = append ? '다음 상품 다시 불러오기' : '상품 다시 불러오기';
     retryButton.hidden = false;
   }
+  // Try once more by itself before the visitor has to press anything.
+  if (!autoRetried) {
+    autoRetried = true;
+    if(!append)status.textContent='상품을 불러오는 데 시간이 걸리고 있습니다. 한 번 더 불러오는 중입니다.';
+    setTimeout(function () { if (currentRequest === requestNumber) load(append); }, 500);
+  }
 } finally {
   clearTimeout(timer);
   if (currentRequest === requestNumber) {loading=false;box.setAttribute('aria-busy','false');if(moreButton){moreButton.disabled=false;moreButton.hidden=!hasMore;}}
@@ -259,6 +267,7 @@ try {
 }
 
 function searchProducts() {
+  autoRetried = false;
   country = countrySelect.value;
   scopeAll=!!(countrySelect.dataset&&countrySelect.dataset.all==='true');
   days = Number(daysSelect.value);
