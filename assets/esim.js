@@ -139,7 +139,7 @@ items.forEach(function (p, i) {
   const meta = document.createElement('p');
   meta.className = 'meta';
   meta.textContent =
-    '데이터: ' + (p.dataAmount || '-') +
+    '데이터: ' + (p.isUnlimited === true ? '무제한 (저속·고속·초고속 중 어느 것인지 구매 페이지에서 확인)' : p.dataAmount || '-') +
     '\n이용기간: ' + (p.validityDays || '-') + '일' +
     '\n통신망: ' + (p.networkType || '-') +
     ' · ' + (p.isLocalNetwork === true ? '현지망' : p.isLocalNetwork === false ? '로밍' : '망 유형 확인 필요') +
@@ -150,7 +150,7 @@ items.forEach(function (p, i) {
     '\n사용 국가: '+(Array.isArray(p.coverageCountries)&&p.coverageCountries.length?p.coverageCountries.join(', '):p.countryName||p.countryCode||'구매 페이지 확인');
 
   meta.hidden=true;meta.id='product-conditions-'+i;
-  const specs=document.createElement('p');specs.className='product-key-spec';specs.textContent=(p.isUnlimited===true?'무제한 데이터':p.dataAmount||'데이터 확인 필요')+' · '+(p.validityDays?p.validityDays+'일':'기간 확인 필요')+'\n'+(p.dataType==='daily'?'매일 제공':p.dataType==='total'?'전체 기간 총량':'제공 방식 확인 필요');
+  const specs=document.createElement('p');specs.className='product-key-spec';specs.textContent=(p.isUnlimited===true?'무제한 데이터':p.dataAmount||'데이터 확인 필요')+' · '+(p.validityDays?p.validityDays+'일':'기간 확인 필요')+'\n'+(p.dataType==='daily'?'매일 제공':p.dataType==='total'?'전체 기간 총량':'제공 방식 확인 필요')+(p.isUnlimited===true?'\n속도는 상품마다 다름, 구매 페이지에서 확인':'');
   const toggle=document.createElement('button');toggle.type='button';toggle.className='product-details-toggle';toggle.textContent='상세 조건 보기';toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-controls',meta.id);toggle.addEventListener('click',()=>{meta.hidden=!meta.hidden;toggle.setAttribute('aria-expanded',String(!meta.hidden));toggle.textContent=meta.hidden?'상세 조건 보기':'상세 조건 접기';});
 
   const price = document.createElement('strong');
