@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T01:32:03.140843+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "news",
+  "draft_file": "2026-12-24-china-snow-mountain-tour-popular-among-vietnamese-fff08704392b.md",
+  "review_file": "2026-12-24-china-snow-mountain-tour-popular-among-vietnamese-fff08704392b.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "3. \"일본·한국 대신 가성비 눈꽃 여행\"… 베트남인에 인기 폭발한 700만 동 중국 설산 투어 - 씬짜오베트남",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBScUxnNGJHY0NfN20zNUNEbmsyWmNFVVNJS21fb2dkbTBMY2R0TE00YmN4dTd0OEFONUI5VVhoeUZCNWtyMVJ5dA?oc=5",
+      "source_count": 2,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}
