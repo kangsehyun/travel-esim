@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T01:25:10.399149+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 베트남, 국가 관광 플랫폼 ‘vietnam.travel’ 첫선 - Thông tấn xã Việt Nam (TTXVN)",
+      "source_url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxOMG12dHpLSEhodDdMYmpqTUxzUmU1blllV1BaQ2daQVA5MGR4Q3B4N2VwdFg0MWRwY0RrNm43enRhclVzNjE2V05PZE4yUlJtN3BHTHRUNWtTb3E1SDNxUFYtWk9jQVNOdkpva1hzeDBjelljV0pUS0tIYlF0YzFVNjg2RW84RFY4Sm9nTlh3M0NGWGFoV2U4aHNiODVKZUhDSlA3MjZ2YXhxUHlURm9TMk53MEZDVGdHbWI0NG1FQnNpODA4ek96V092ZE9jeWR1dXhaOTIxWVpBVmV2T0wxUVFaV29jOXRmQ0pKcTFtV1VkTDBYUkp6ZmhieUVzMDgyZEJQYVhfTElWeFpydFdZN1R0TUJSVUtubC1ESU1zZ3lQWlJWOVZ1ejUwbHZjRXJvVlJsM1d4aFVBdVhWNzhPZHJ5dXBUeG4tOGdhU3gyX0xnS05jbnJoZlo1X2VrNXlKVkUtWnI2eXJfbGJlMDVvZk1iRm5VZERVd3hxVTdxZDU2RXFpSndNQmkydE5OLUJONTRSVHdNbDIwV2UybXYwOW10SVdoSnhaYnJfNnJjeVhKVTNFekw2QzE1dWpXd01DWEdrOGhTUXlrMHhWMGVSRm1RdGc1dG00RjZxRnhKdlQ3RTB2YS1USUR3Vk5CSW0wd0t0VW5PbkNBZUpmMUl2ZW85ZHlQY3QzYWlKeGVYVjByUmc?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. 베트남항공, 2026 월드 트래블 어워즈 수상과 기내식·마일리지·정시 운항 실제 승객 평가 - 이로운뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HX0xEeERsQnRXMWVtWnVZM3d0UmxwUm5kN3VDVTBUQVAxOXF6V00teFpBeTBlQTR5Z0NTV3FBVm5jYVlGWDgwU21FSlFFSHlKRkxRajBYcUkxQk9TSmE3OU5zYTAxUHM?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "3. 베트남항공, ‘2026 월드 트래블 어워즈’ 6개 부문 수상.. \"문화 항공사\" - 디스커버리뉴스(DISCOVERYNEWS)",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsY3VrZTJnelc4M2Y5emthX3VwbU5ndFhFTXBmblFlajVnVl9CUVVucFJCYmx0UzdleDl5b3J1OTJFSkdkd3BORHc5OWpxNmVLWHF0cThrR0ZrclRnaWc1X2MwdWJGVENkTmZyLWpIeHBPZw?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
