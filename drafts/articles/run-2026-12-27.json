@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T00:54:06.595386+00:00",
+  "status": "generated",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "selection_mode": "news",
+  "draft_file": "2026-12-27-korea-japan-air-travel-30-million-ad610a78e836.md",
+  "review_file": "2026-12-27-korea-japan-air-travel-30-million-ad610a78e836.review.json",
+  "verification_status": "insufficient_evidence",
+  "source_attempts": [
+    {
+      "title": "1. 투어비스, 태국관광청과 연말 기획전 - 트래블데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TV29Sa1BHZ0xLSXNBb1NPLXlHZ2t6UjdwenFSRlBGa01rTkpMdVVBQVRVRFotcGJjcEJISkdyT0dfUU5QVjFMLVEwVmY3cnRUZm05SllOQjZLdnNSc3V1c1dSeGNoS1R6QkVTbm05LW0?oc=5",
+      "source_count": 0,
+      "eligible_source_count": 0,
+      "error_count": 1
+    },
+    {
+      "title": "2. 유네스코 등재 타이 마사지부터 허브 스파까지…태국 웰니스 여행 - 뉴스트래블",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NemlxejRyMkUtOWNycEFqM1lRczhlYnZwYms2b0xNaUh2MDNOeVc3YUw2SE9PQVgzX2NmRFV0UE1yYlZYbWg4X2w5a1VaWW9yUFZWZEZOajFTeTVvQmp5SXFwbUpkUQ?oc=5",
+      "source_count": 0,
+      "eligible_source_count": 0,
+      "error_count": 1
+    },
+    {
+      "title": "2. Korea-Japan Air Travel Tops 30 Million for First Time - Seoul Economic Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEFJb1N1Vi16T3FWbFBhLWRYSEFNeGk5Zl9zTFN5OXpnRFIyYjc2TVh1X0ltZzNoMVhZVUFtN2ZkdzJGdUJ4LVlOcXNlSVFoc3pMUEhfdnVpNWktWXVBX2dxb1FkNTM5WUFUQVdBUGI3a1pYb19XaGtsLVFPUDRSU3c5NHhibm53X3U4MjZtNzZWZnhGVjZTVnoyVQ?oc=5",
+      "source_count": 2,
+      "eligible_source_count": 1,
+      "error_count": 0
+    }
+  ]
+}
