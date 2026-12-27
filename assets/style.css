@@ -274,9 +274,14 @@ button.back{padding:0 20px;border:2px solid var(--ink);background:#fff;cursor:po
   .wrap{width:calc(100% - 32px)}
   .nav{flex-wrap:wrap;min-height:0;padding:10px 0 6px}
   .nav nav{width:100%;justify-content:space-between;gap:8px}
-  .home-hero{padding:20px 0 52px;gap:28px}
-  .home-hero .lead{margin-top:14px}
-  .sim{padding:26px 20px 22px;clip-path:polygon(0 0,calc(100% - 64px) 0,100% 64px,100% 100%,0 100%)}
+  /* 휴대폰 첫 화면에서 비교 버튼이 통계 안내 막대 위에 보이도록 간격을 줄입니다. */
+  .home-hero{padding:8px 0 52px;gap:18px}
+  .home-hero .lead{margin-top:8px}
+  .sim svg{width:46px;height:36px}
+  .sim fieldset{margin-top:16px}
+  .sim-price{min-height:80px;margin-top:14px}
+  .sim .primary{margin-top:8px}
+  .sim{padding:20px 20px 22px;clip-path:polygon(0 0,calc(100% - 64px) 0,100% 64px,100% 100%,0 100%)}
   .section{padding:48px 0}
   .page{padding:24px 0 56px}
   .sim-cards,.destination-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
