@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T01:17:17.736384+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 타오위안 공항에서 타이베이 시내로 가장 빠르게｜직행열차와 심야 대안 - vocus.cc",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPYUthYVA1UUcybF9WRkN0bURWS091Rnc2dXNtQTVpUU9icTNBMTZXd1pkYnRuVlE0R2w3SHdtejBXRGJVOFgtUFJvYl9pb0NsX01LRDdDaVJHUHVBN094YWF6dDFqc1RsZ3pfT1pJQ2l5cDhIZndxOdIBeEFVX3lxTFBPYUthYVA1UUcybF9WRkN0bURWS091Rnc2dXNtQTVpUU9icTNBMTZXd1pkYnRuVlE0R2w3SHdtejBXRGJVOFgtUFJvYl9pb0NsX01LRDdDaVJHUHVBN094YWF6dDFqc1RsZ3pfT1pJQ2l5cDhIZndxOQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "1. Travel – 2027년 새해, 기차 타고 베트남을 달리다 - 씬짜오베트남",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YakpjT3BlUFROWi1mRkFCVWFjNzBiSHZMNVFVc3l2ekFNQ2xpa21Ja2hDcUlEaHhZSmczd2dTZVluQlUwcWR5RQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. 베트남 푸꾸옥, 미슐랭 선정 ‘내년에 가볼 만한 미식여행지 14선’ 꼽혀…동남아 유일 - 인사이드비나",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IcVp3dUprYjFLdFNJS1VoYmlaR00zdGNmYmVoSkNiNzRRRDI5ZXFJVldkd2JhV3NoUGYyU2dxYld5WWEzclctQ2owemsxVWtJaDZPNXA4TTg4QzdHb2JGbC1wMFNXZlp3ZEhYcw?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
