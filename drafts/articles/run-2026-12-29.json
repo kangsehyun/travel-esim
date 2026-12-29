@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T03:44:56.731012+00:00",
+  "status": "skipped_insufficient_evidence",
+  "publication_hold": true,
+  "fallback_revision": 1,
+  "source_attempts": [
+    {
+      "title": "1. 타오위안 공항에서 타이베이 시내로 가장 빠르게｜직행열차와 심야 대안 - vocus.cc",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPYUthYVA1UUcybF9WRkN0bURWS091Rnc2dXNtQTVpUU9icTNBMTZXd1pkYnRuVlE0R2w3SHdtejBXRGJVOFgtUFJvYl9pb0NsX01LRDdDaVJHUHVBN094YWF6dDFqc1RsZ3pfT1pJQ2l5cDhIZndxOdIBeEFVX3lxTFBPYUthYVA1UUcybF9WRkN0bURWS091Rnc2dXNtQTVpUU9icTNBMTZXd1pkYnRuVlE0R2w3SHdtejBXRGJVOFgtUFJvYl9pb0NsX01LRDdDaVJHUHVBN094YWF6dDFqc1RsZ3pfT1pJQ2l5cDhIZndxOQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "1. 사파, 아시아 겨울 여행지 7선 선정…동남아 유일 - 씬짜오베트남",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OM3JEcmxkQTU1ZUJKRHlSTnM5WDdodGVlM3VWRk5vSzdVMEFtM0RmT0hEV3l1NEhTREs1aTBIQmJ1b01odV82UA?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    },
+    {
+      "title": "2. Travel – 2027년 새해, 기차 타고 베트남을 달리다 - 씬짜오베트남",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YakpjT3BlUFROWi1mRkFCVWFjNzBiSHZMNVFVc3l2ekFNQ2xpa21Ja2hDcUlEaHhZSmczd2dTZVluQlUwcWR5RQ?oc=5",
+      "source_count": 1,
+      "eligible_source_count": 0,
+      "error_count": 0
+    }
+  ]
+}
